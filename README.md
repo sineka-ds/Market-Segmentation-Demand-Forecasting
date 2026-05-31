@@ -36,5 +36,8 @@ transactions to segment customers and forecast product demand.
 - shap_importance.csv  — SHAP feature importance
 - feature_importance.csv — XGBoost feature importance
 
+## View Full Notebook
+ [Click here to view the complete project notebook](https://nbviewer.org/github/sineka-ds/Market-Segmentation-Demand-Forecasting/blob/main/Market_Segmentation_Project.ipynb)
+
 ## 👤 Author
 Sineka — Business Analyst
